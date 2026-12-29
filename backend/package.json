@@ -1,0 +1,39 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/api/server.js",
+  "scripts": {
+    "dev:api": "tsx watch src/api/server.ts",
+    "dev:worker": "tsx watch src/temporal/worker.ts",
+    "build": "tsc",
+    "typecheck": "tsc -p tsconfig.typecheck.json",
+    "test": "tsc && node scripts/bundleWorkflow.js && jest --runInBand"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4",
+    "@temporalio/activity": "1.28.0",
+    "@temporalio/client": "1.28.0",
+    "@temporalio/common": "1.28.0",
+    "@temporalio/worker": "1.28.0",
+    "@temporalio/workflow": "1.28.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@temporalio/testing": "1.28.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.15.0",
+    "@types/supertest": "^6.0.3",
+    "jest": "^30.0.0",
+    "supertest": "^7.1.1",
+    "ts-jest": "^29.4.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3"
+  }
+}

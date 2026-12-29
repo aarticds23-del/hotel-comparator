@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Test & coverage output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Personal study guide (not part of repo)
+study/
+
+# Logs & debug files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches & temporary files
+.cache/
+.vite/
+.turbo/
+.temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# Local Temporal persistence (if ever run with --db-filename)
+*.db
+*.db-shm
+*.db-wal
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
